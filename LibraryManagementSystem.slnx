@@ -1,1 +1,3 @@
-<Solution />
+<Solution>
+  <Project Path="LibraryConsoleApplication/LibraryConsoleApplication.csproj" />
+</Solution>
